@@ -1,0 +1,19 @@
+# Sensitive files
+dotenv
+*.db
+.env
+__pycache__/
+*.pyc
+
+# Firebase/Deployment temp files
+functions/venv/
+functions/__pycache__/
+public/
+firebase.json
+.firebaserc
+FIREBASE_GUIDE.md
+test_ai.py
+
+# Local editor files
+.vscode/
+.idea/

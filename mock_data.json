@@ -1,0 +1,388 @@
+{
+    "destinations": [
+        {
+            "name": "Paris",
+            "history": "Paris, France's capital, is a major European city and a global center for art, fashion, gastronomy and culture. Its 19th-century cityscape is crisscrossed by wide boulevards and the River Seine. Beyond such landmarks as the Eiffel Tower and the 12th-century, Gothic Notre-Dame cathedral, the city is known for its cafe culture and designer boutiques along the Rue du Faubourg Saint-Honoré.",
+            "budget_estimate": {
+                "currency": "INR",
+                "total": 135000,
+                "breakdown": {
+                    "flight": 54000,
+                    "accommodation": 45000,
+                    "food": 18000,
+                    "activities": 18000
+                }
+            },
+            "hotels": [
+                {
+                    "name": "Hotel Le Walt",
+                    "rating": 4.5,
+                    "price_per_night": 13500,
+                    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                },
+                {
+                    "name": "Pullman Paris Tour Eiffel",
+                    "rating": 4.2,
+                    "price_per_night": 16200,
+                    "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                }
+            ],
+            "cabs": [
+                {
+                    "type": "Standard",
+                    "price_per_day": 4500,
+                    "provider": "Uber"
+                },
+                {
+                    "type": "Luxury",
+                    "price_per_day": 10800,
+                    "provider": "Blacklane"
+                }
+            ],
+            "itinerary": [
+                {
+                    "day": 1,
+                    "title": "Arrival & The Iron Lady",
+                    "activities": [
+                        "Check in to Hotel",
+                        "Visit the Eiffel Tower",
+                        "Seine River Cruise"
+                    ],
+                    "places_to_visit": [
+                        "Eiffel Tower",
+                        "Champ de Mars"
+                    ]
+                },
+                {
+                    "day": 2,
+                    "title": "Art & History",
+                    "activities": [
+                        "Louvre Museum",
+                        "Notre-Dame Cathedral",
+                        "Walk through Le Marais"
+                    ],
+                    "places_to_visit": [
+                        "Louvre",
+                        "Notre-Dame"
+                    ]
+                },
+                {
+                    "day": 3,
+                    "title": "Royalty & Shopping",
+                    "activities": [
+                        "Palace of Versailles (Day Trip)",
+                        "Champs-Élysées Shopping"
+                    ],
+                    "places_to_visit": [
+                        "Versailles",
+                        "Arc de Triomphe"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Tokyo",
+            "history": "Tokyo, Japan’s busy capital, mixes the ultramodern and the traditional, from neon-lit skyscrapers to historic temples. The opulent Meiji Shinto Shrine is known for its towering gate and surrounding woods. The Imperial Palace sits amid large public gardens. The city's many museums offer exhibits ranging from classical art (in the Tokyo National Museum) to a reconstructed kabuki theater (in the Edo-Tokyo Museum).",
+            "budget_estimate": {
+                "currency": "INR",
+                "total": 110000,
+                "breakdown": {
+                    "flight": 44000,
+                    "accommodation": 38500,
+                    "food": 16500,
+                    "activities": 11000
+                }
+            },
+            "hotels": [
+                {
+                    "name": "Park Hyatt Tokyo",
+                    "rating": 5.0,
+                    "price_per_night": 27500,
+                    "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                },
+                {
+                    "name": "Shinjuku Granbell Hotel",
+                    "rating": 4.0,
+                    "price_per_night": 8250,
+                    "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                }
+            ],
+            "cabs": [
+                {
+                    "type": "Taxi",
+                    "price_per_day": 5500,
+                    "provider": "Japan Taxi"
+                }
+            ],
+            "itinerary": [
+                {
+                    "day": 1,
+                    "title": "Shinjuku & Shibuya",
+                    "activities": [
+                        "Arrival & Check-in",
+                        "Shibuya Crossing",
+                        "Shinjuku Nightlife"
+                    ],
+                    "places_to_visit": [
+                        "Shibuya Crossing",
+                        "Golden Gai"
+                    ]
+                },
+                {
+                    "day": 2,
+                    "title": "History & Culture",
+                    "activities": [
+                        "Senso-ji Temple",
+                        "Tokyo Skytree",
+                        "Akihabara Electronics district"
+                    ],
+                    "places_to_visit": [
+                        "Senso-ji",
+                        "Akihabara"
+                    ]
+                },
+                {
+                    "day": 3,
+                    "title": "Fashion & Future",
+                    "activities": [
+                        "Harajuku Takeshita Street",
+                        "Meiji Shrine",
+                        "TeamLab Planets"
+                    ],
+                    "places_to_visit": [
+                        "Harajuku",
+                        "TeamLab"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "London",
+            "history": "London, the capital of England and the United Kingdom, is a 21st-century city with history stretching back to Roman times. At its centre stand the imposing Houses of Parliament, the iconic 'Big Ben' clock tower and Westminster Abbey, site of British monarch coronations. Across the Thames River, the London Eye observation wheel provides panoramic views of the South Bank cultural complex, and the entire city.",
+            "budget_estimate": {
+                "currency": "INR",
+                "total": 126000,
+                "breakdown": {
+                    "flight": 42000,
+                    "accommodation": 52500,
+                    "food": 15750,
+                    "activities": 15750
+                }
+            },
+            "hotels": [
+                {
+                    "name": "The Ritz London",
+                    "rating": 4.8,
+                    "price_per_night": 63000,
+                    "image": "https://images.unsplash.com/photo-1565031491-081bf50b6348?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                },
+                {
+                    "name": "The Savoy",
+                    "rating": 4.7,
+                    "price_per_night": 57750,
+                    "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                }
+            ],
+            "cabs": [
+                {
+                    "type": "Black Cab",
+                    "price_per_day": 8400,
+                    "provider": "London Taxis"
+                }
+            ],
+            "itinerary": [
+                {
+                    "day": 1,
+                    "title": "Royals & Rivers",
+                    "activities": [
+                        "Buckingham Palace",
+                        "Westminster Abbey",
+                        "London Eye"
+                    ],
+                    "places_to_visit": [
+                        "Buckingham Palace",
+                        "London Eye"
+                    ]
+                },
+                {
+                    "day": 2,
+                    "title": "Museums & History",
+                    "activities": [
+                        "British Museum",
+                        "Tower of London",
+                        "Tower Bridge"
+                    ],
+                    "places_to_visit": [
+                        "British Museum",
+                        "Tower Bridge"
+                    ]
+                },
+                {
+                    "day": 3,
+                    "title": "Modern London",
+                    "activities": [
+                        "The Shard",
+                        "Tate Modern",
+                        "Borough Market"
+                    ],
+                    "places_to_visit": [
+                        "The Shard",
+                        "Tate Modern"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "New York",
+            "history": "New York City comprises 5 boroughs sitting where the Hudson River meets the Atlantic Ocean. At its core is Manhattan, a densely populated borough that’s among the world’s major commercial, financial and cultural centers. Its iconic sites include skyscrapers such as the Empire State Building and sprawling Central Park. Broadway theater is staged in neon-lit Times Square.",
+            "budget_estimate": {
+                "currency": "INR",
+                "total": 166000,
+                "breakdown": {
+                    "flight": 41500,
+                    "accommodation": 83000,
+                    "food": 24900,
+                    "activities": 16600
+                }
+            },
+            "hotels": [
+                {
+                    "name": "The Plaza",
+                    "rating": 4.9,
+                    "price_per_night": 66400,
+                    "image": "https://images.unsplash.com/photo-1529290130-4ca3753253ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                },
+                {
+                    "name": "Arlo NoMad",
+                    "rating": 4.4,
+                    "price_per_night": 20750,
+                    "image": "https://images.unsplash.com/photo-1568495248636-6432b916d4e6?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                }
+            ],
+            "cabs": [
+                {
+                    "type": "Yellow Cab",
+                    "price_per_day": 4980,
+                    "provider": "NYC Taxi"
+                }
+            ],
+            "itinerary": [
+                {
+                    "day": 1,
+                    "title": "Iconic Manhattan",
+                    "activities": [
+                        "Times Square",
+                        "Central Park",
+                        "Empire State Building"
+                    ],
+                    "places_to_visit": [
+                        "Times Square",
+                        "Central Park"
+                    ]
+                },
+                {
+                    "day": 2,
+                    "title": "Art & Lady Liberty",
+                    "activities": [
+                        "Statue of Liberty",
+                        "The Met Museum",
+                        "Brooklyn Bridge"
+                    ],
+                    "places_to_visit": [
+                        "Statue of Liberty",
+                        "Brooklyn Bridge"
+                    ]
+                },
+                {
+                    "day": 3,
+                    "title": "Downtown Vibes",
+                    "activities": [
+                        "9/11 Memorial",
+                        "Wall Street",
+                        "SoHo Shopping"
+                    ],
+                    "places_to_visit": [
+                        "Wall Street",
+                        "SoHo"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Dubai",
+            "history": "Dubai is a city and emirate in the United Arab Emirates known for luxury shopping, ultramodern architecture and a lively nightlife scene. Burj Khalifa, an 830m-tall tower, dominates the skyscraper-filled skyline. At its foot lies Dubai Fountain, with jets and lights choreographed to music. On artificial islands just offshore is Atlantis, The Palm, a resort with water and marine-animal parks.",
+            "budget_estimate": {
+                "currency": "INR",
+                "total": 113000,
+                "breakdown": {
+                    "flight": 33900,
+                    "accommodation": 45200,
+                    "food": 22600,
+                    "activities": 11300
+                }
+            },
+            "hotels": [
+                {
+                    "name": "Burj Al Arab",
+                    "rating": 5.0,
+                    "price_per_night": 33900,
+                    "image": "https://images.unsplash.com/photo-1580674285054-bed31e145f59?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                },
+                {
+                    "name": "Atlantis The Palm",
+                    "rating": 4.8,
+                    "price_per_night": 18080,
+                    "image": "https://images.unsplash.com/photo-1546412414-8035e1776c9a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+                }
+            ],
+            "cabs": [
+                {
+                    "type": "Standard",
+                    "price_per_day": 2260,
+                    "provider": "Dubai Taxi"
+                }
+            ],
+            "itinerary": [
+                {
+                    "day": 1,
+                    "title": "Heights & Fountains",
+                    "activities": [
+                        "Burj Khalifa",
+                        "Dubai Mall",
+                        "Dubai Fountain"
+                    ],
+                    "places_to_visit": [
+                        "Burj Khalifa",
+                        "Dubai Mall"
+                    ]
+                },
+                {
+                    "day": 2,
+                    "title": "Palm & Sand",
+                    "activities": [
+                        "Palm Jumeirah",
+                        "Jumeirah Beach",
+                        "Desert Safari"
+                    ],
+                    "places_to_visit": [
+                        "Palm Jumeirah",
+                        "Desert"
+                    ]
+                },
+                {
+                    "day": 3,
+                    "title": "Old & New",
+                    "activities": [
+                        "Dubai Frame",
+                        "Gold Souk",
+                        "Dubai Marina"
+                    ],
+                    "places_to_visit": [
+                        "Dubai Marina",
+                        "Gold Souk"
+                    ]
+                }
+            ]
+        }
+    ]
+}
